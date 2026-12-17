@@ -5,23 +5,23 @@ class Procly < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/philippe-desplats/procly/releases/download/v0.6.0/procly-0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "53f68614c41b9bd01b1ff9b8a6468eb00e436d8d679378a75c3da111b375e7d5"
+      url "https://github.com/philippe-desplats/procly/releases/download/v0.7.0/procly-0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ff6599baadb5806ad6afc4255eb3fd38e0e61d0319cba5769d1d08bd9c2ba88d"
     end
     on_intel do
-      url "https://github.com/philippe-desplats/procly/releases/download/v0.6.0/procly-0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "9ee02fad3974d4a2453dde8d97705709f78b0c369cbeedb8a1859c506504ecf0"
+      url "https://github.com/philippe-desplats/procly/releases/download/v0.7.0/procly-0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "1b762f1d2048c0d3be4d974a26a78ad807151300ef34c910b86e4b42d3b983e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/philippe-desplats/procly/releases/download/v0.6.0/procly-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7fdb764cf276b016a2a919542364132f07cc3a9eebd78f2c49f33ed79eb1a306"
+      url "https://github.com/philippe-desplats/procly/releases/download/v0.7.0/procly-0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "69513fa5d864afdc4a1ca3a8259e78c6b75f06033f30154fac037a3b079157bd"
     end
     on_intel do
-      url "https://github.com/philippe-desplats/procly/releases/download/v0.6.0/procly-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4e4c8a5f392091cf0781d84c161d1c26e524578890d80004790ab94f578c4633"
+      url "https://github.com/philippe-desplats/procly/releases/download/v0.7.0/procly-0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "566bbc648a140681922432456fb43c81e0f27a6ba8c5cd803e5d2b24674e9c08"
     end
   end
 
