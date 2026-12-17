@@ -1,12 +1,12 @@
 cask "procly-app" do
-  version "0.5.6"
+  version "0.6.0"
 
   on_arm do
-    sha256 "efa8101515b2336cc36530997ae2b62cab71e713c9b9a3a12b233b19846c229b"
+    sha256 "95a25118a6a45141e36f27b9a36e8ba3cf49e841c0fa611534ca110d04ea6081"
     url "https://github.com/philippe-desplats/procly/releases/download/v#{version}/Procly-#{version}-aarch64-apple-darwin.dmg"
   end
   on_intel do
-    sha256 "80d6c4fffcfe98fca870e1fd14f34f64f1a4c713f8bc630d45588f700d0d9770"
+    sha256 "c39c08252ab766560f02689b34bb25444739f0e006c40458ed6de089c53320c8"
     url "https://github.com/philippe-desplats/procly/releases/download/v#{version}/Procly-#{version}-x86_64-apple-darwin.dmg"
   end
 
